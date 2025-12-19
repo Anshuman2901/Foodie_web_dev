@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foodie:- By Anshuman Jha(2501010110)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Foodie</div>
+      <nav>
+        <a href="#categories">Categories</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#offers">Offers</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#app">App</a>
+      </nav>
+      <div class="auth">
+        <button class="btn">Login</button>
+        <button class="btn primary">Sign Up</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="Main">
+      <div class="hero-left">
+        <div class="eyebrow">Delicious & Fast</div>
+        <h1>Delicious food,<br/>delivered to you</h1>
+        <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Discover the best food in your city with Foodie!</p>
+        <div style="display:flex; gap:12px; margin-top:12px; align-items:center">
+          <a class="order-now" href="#">Order Now</a>
+          <button class="btn" id="exploreBtn">Explore Menu</button>
+        </div>
+
+        <div class="search" style="margin-top:18px">
+          <input id="searchInput" placeholder="Search restaurants, dishes or cuisines" />
+          <select id="categorySelect" aria-label="Filter category"><option value="all">All Categories</option></select>
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="photos/foodie_icon.gif" alt="hero">
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <h2>Browse by Category</h2>
+      <div class="cats" id="categoriesList"></div>
+
+      <h2 id="restaurants" style="margin-top:28px">Featured Restaurants</h2>
+      <div class="cards" id="restaurantCards"></div>
+
+      <h2 id="offers" style="margin-top:28px">Promo Offers</h2>
+      <div class="promo">
+        <div class="tile">🎉 <strong>Get 30% OFF</strong> on your first order — use code <em>WELCOME30</em></div>
+        <div class="tile">🚚 Free delivery on orders above <strong>Rs.200</strong></div>
+        <div class="tile">🍔 Buy 1 Get 1 Free on Burgers every <strong>Friday</strong></div>
+      </div>
+
+      <h2 id="testimonials" style="margin-top:28px">What Our Customers Say</h2>
+      <div class="testi" id="testimonialsList"></div>
+
+      <div id="app" class="app" style="margin-top:28px">
+        <div>
+          <h3>Get the Foodie App</h3>
+          <p class="muted">Order food on the go! Download our app for the best experience and exclusive app-only deals.</p>
+          <div style="margin-top:12px; display:flex; gap:8px; align-items:center">
+            <img src="photos/image.png" style="height:56px; width:auto; border-radius:8px" alt="play">
+            <img src="photos/download.jpg" style="height:56px; width:auto; border-radius:8px" alt="apple">
+          </div>
+        </div>
+        <div style="width:120px; text-align:center">
+          <img src="photos/186239.png" style="width:100%" alt="phone">
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="fwrap">
+      <div>
+        <h4 style="color:var(--pink)">Cities Served</h4>
+        <div class="muted">Chandigarh<br/>Gurugram<br/>Jaipur<br/>Dausa<br/>Chhapra</div>
+      </div>
+      <div>
+        <h4 style="color:var(--pink)">Contact</h4>
+        <div class="muted">Email: support.Aj29@foodie.com<br/>Phone: +91 92898 61839</div>
+      </div>
+      <div>
+        <h4 style="color:var(--pink)">Follow Us</h4>
+        <div class="muted">Twitter · Instagram · Facebook</div>
+      </div>
+    </div>
+    <div style="text-align:center; color:#777; padding-bottom:20px">© 2025-30 SSxVKG. All rights reserved.</div>
+  </footer>
+
+  <!-- Modal for restaurant details -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="inner" role="document">
+      <button id="closeModal" class="btn" style="float:right">Close</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
