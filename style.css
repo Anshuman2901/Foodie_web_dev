@@ -441,3 +441,7 @@ footer a {
 .star {
   color: #f4b400;
 }
+
+.cat.active {
+  transform: translateY(-6px);
+}
